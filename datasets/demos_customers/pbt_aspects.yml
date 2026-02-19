@@ -1,0 +1,83 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: customer_id
+    type: string
+    nullable: true
+    metadata:
+      description: Unique identifier assigned to each customer.
+      mappings: []
+      tags: []
+  - name: first_name
+    type: string
+    nullable: true
+    metadata:
+      description: Customer's given name.
+      mappings: []
+      tags: []
+  - name: last_name
+    type: string
+    nullable: true
+    metadata:
+      description: Customer's family or surname.
+      mappings: []
+      tags: []
+  - name: date_of_birth
+    type: date
+    nullable: true
+    metadata:
+      description: Customer's date of birth, used for age verification and eligibility.
+      mappings: []
+      tags: []
+  - name: email
+    type: string
+    nullable: true
+    metadata:
+      description: Customer's email address for communication and notifications.
+      mappings: []
+      tags: []
+  - name: phone
+    type: string
+    nullable: true
+    metadata:
+      description: Customer's contact phone number.
+      mappings: []
+      tags: []
+  - name: country
+    type: string
+    nullable: true
+    metadata:
+      description: Country where the customer resides.
+      mappings: []
+      tags: []
+  - name: kyc_status
+    type: string
+    nullable: true
+    metadata:
+      description: Current status of the customer's identity verification process.
+      mappings: []
+      tags: []
+  - name: risk_rating
+    type: string
+    nullable: true
+    metadata:
+      description: Assessment of the customer's risk profile for business or compliance
+        purposes.
+      mappings: []
+      tags: []
+  - name: created_at
+    type: timestamp
+    nullable: true
+    metadata:
+      description: Timestamp when the customer account was created.
+      mappings: []
+      tags: []
+  - name: updated_at
+    type: timestamp
+    nullable: true
+    metadata:
+      description: The most recent date and time when the customer's information was
+        changed.
+      mappings: []
+      tags: []

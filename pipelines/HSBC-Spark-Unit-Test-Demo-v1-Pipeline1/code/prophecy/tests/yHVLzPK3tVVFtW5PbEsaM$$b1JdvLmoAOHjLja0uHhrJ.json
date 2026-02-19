@@ -1,0 +1,50 @@
+{
+  "unitTests" : [ {
+    "data" : {
+      "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "txn_type",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ ]
+      },
+      "ESTHFcPB4o2_K8MdJrY7P$$4BKJNHcpzHoOu8J8AWcY3" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "txn_type",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ {
+          "name" : "txn_type_lower",
+          "expression" : {
+            "predicate" : "txn_type = lower(txn_type)",
+            "format" : "sql"
+          }
+        } ]
+      }
+    },
+    "name" : "Unit Test ",
+    "testType" : "outputPredicate",
+    "language" : "python"
+  } ],
+  "language" : "python"
+}

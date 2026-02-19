@@ -1,0 +1,192 @@
+{
+  "unitTests" : [ {
+    "data" : {
+      "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ ]
+        },
+        "predicates" : [ ]
+      },
+      "GeVErb_oqdIobl0ruT2QV$$FQnwYfB6KGGJzjpheCa-F" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "merchant_category",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ {
+          "name" : "test1",
+          "expression" : {
+            "predicate" : "merchant_category != \"\"",
+            "format" : "sql"
+          }
+        } ]
+      },
+      "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "merchant_category",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "Category describing the type of merchant or business for the transaction.",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ ]
+      },
+      "q8Lj-o3Eth0Lyvc0tfL-Y$$u9hDD3qNKronrx2OUPszN" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ ]
+        },
+        "predicates" : [ ]
+      },
+      "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ ]
+        },
+        "predicates" : [ ]
+      }
+    },
+    "name" : "Unit Test ",
+    "testType" : "outputPredicate",
+    "language" : "python"
+  }, {
+    "data" : {
+      "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "customer_id",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "Unique identifier assigned to each customer.",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ ]
+      },
+      "GeVErb_oqdIobl0ruT2QV$$FQnwYfB6KGGJzjpheCa-F" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "transaction_id",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          }, {
+            "name" : "account_id",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          }, {
+            "name" : "customer_id",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ {
+          "name" : "test1",
+          "expression" : {
+            "predicate" : "transaction_id is not null",
+            "format" : "sql"
+          }
+        }, {
+          "name" : "test2",
+          "expression" : {
+            "predicate" : "account_id is not null",
+            "format" : "sql"
+          }
+        }, {
+          "name" : "test3",
+          "expression" : {
+            "predicate" : "customer_id is not null",
+            "format" : "sql"
+          }
+        } ]
+      },
+      "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ {
+            "name" : "transaction_id",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "Unique identifier for each transaction.",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          }, {
+            "name" : "account_id",
+            "type" : "string",
+            "nullable" : true,
+            "metadata" : {
+              "description" : "Unique identifier for the account involved in the transaction.",
+              "mappings" : [ ],
+              "tags" : [ ]
+            }
+          } ]
+        },
+        "predicates" : [ ]
+      },
+      "q8Lj-o3Eth0Lyvc0tfL-Y$$u9hDD3qNKronrx2OUPszN" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ ]
+        },
+        "predicates" : [ ]
+      },
+      "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd" : {
+        "values" : [ ],
+        "schema" : {
+          "type" : "struct",
+          "fields" : [ ]
+        },
+        "predicates" : [ ]
+      }
+    },
+    "name" : "Unit Test _1",
+    "testType" : "outputPredicate",
+    "language" : "python"
+  } ],
+  "language" : "python"
+}

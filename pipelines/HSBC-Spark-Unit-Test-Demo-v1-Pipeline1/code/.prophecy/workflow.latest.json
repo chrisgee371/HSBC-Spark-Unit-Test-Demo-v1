@@ -1,0 +1,3207 @@
+{
+  "metainfo" : {
+    "migrationVersions" : {
+      "gemBuilderVersion" : "v1",
+      "unitTestNullDataMigrated" : true
+    },
+    "functions" : { },
+    "codeGenConfiguration" : {
+      "editableConfig" : true,
+      "plibVersion" : {
+        "mavenVersion" : "9.0.0",
+        "pyPiVersion" : "2.1.10"
+      },
+      "sparkConfigJinjaEnabled" : true,
+      "workflowMode" : "batch"
+    },
+    "id" : "1",
+    "uri" : "pipelines/HSBC-Spark-Unit-Test-Demo-v1-Pipeline1",
+    "sourceSuggestions" : [ ],
+    "pipelineSettingsInfo" : {
+      "applicationName" : "HSBC-Spark-Unit-Test-Demo-v1-Pipeline1",
+      "hasApplication" : true,
+      "isFunctionsPackageDirDefined" : true,
+      "isNullValuesInUnitTestsEnabled" : true,
+      "sparkConfigOptions" : {
+        "disableSparkCreationTimeConfigGeneration" : true
+      }
+    },
+    "language" : "python",
+    "fabricId" : "35322",
+    "frontEndLanguage" : "sql",
+    "mode" : "batch",
+    "udfs" : {
+      "language" : "python",
+      "udfs" : [ ],
+      "functionPackageName" : "geechrisprophecyioteam.hsbcsparkunittestdemov1.functions",
+      "sharedFunctionPackageNames" : [ "prophecy.webapp.functions", "prophecy.data_quality.functions", "prophecy.spark_basic.functions", "prophecy.streaming.functions", "prophecy.warehouse.functions" ]
+    },
+    "udafs" : {
+      "language" : "python",
+      "code" : ""
+    },
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ {
+          "name" : "test_var",
+          "kind" : {
+            "type" : "string",
+            "value" : "temp_val"
+          },
+          "optional" : false,
+          "isWorkflowNodeConfiguration" : false,
+          "isReferenced" : false
+        } ]
+      },
+      "oldCommon" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "fabrics" : { },
+      "instances" : { },
+      "selected" : "default",
+      "nonEditable" : [ ],
+      "isSubscribedPipelineWithPipelineConfigs" : false
+    },
+    "sparkConf" : [ {
+      "name" : "spark.default.parallelism",
+      "value" : "4"
+    }, {
+      "name" : "spark.sql.legacy.allowUntypedScalaUDF",
+      "value" : "true"
+    } ],
+    "hadoopConf" : [ ],
+    "codeMode" : "sparse",
+    "buildSystem" : "maven",
+    "externalDependencies" : [ ],
+    "dependentProjectExternalDependencies" : [ {
+      "projectUID" : "12657",
+      "projectName" : "ProphecyWebAppPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "32699",
+      "projectName" : "ProphecySparkDataQualityPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12654",
+      "projectName" : "ProphecySparkBasicsPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12656",
+      "projectName" : "ProphecyStreamingPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12655",
+      "projectName" : "ProphecyWarehousePython",
+      "externalDependencies" : [ ]
+    } ],
+    "isImported" : false,
+    "interimMode" : "Selective",
+    "interimModeEnabled" : true,
+    "visualCodeInterimMode" : "Disabled",
+    "recordsLimit" : {
+      "enabled" : false,
+      "value" : 1000
+    },
+    "topLevelPackage" : "hsbcsparkunittestdemov1pipeline1",
+    "configTopLevelPackage" : "hsbcsparkunittestdemov1pipeline1",
+    "configurationVersion" : "v2"
+  },
+  "connections" : [ {
+    "id" : "4IO2YPdgYtwBmwITMA78B",
+    "source" : "MytNc9aNrI6S9QsQbCvl9$$pkC-gMoGsj2-FfVM1EzPW",
+    "sourcePort" : "84jUtcgIqpPRqn4wO7ThK$$FIHaVE-zS5hgEDxZIA4Km",
+    "target" : "-2GaJBdN1jkHpOxtlZ3zu$$UO1tKOya6XML9dqk6Fxpc",
+    "targetPort" : "bJC6AD6IkBtFaYx46L4dK$$8weEFPlP0yuqBTOEtFAN-"
+  }, {
+    "id" : "tu_mXmp62C53W7aX7rhq2",
+    "source" : "-2GaJBdN1jkHpOxtlZ3zu$$UO1tKOya6XML9dqk6Fxpc",
+    "sourcePort" : "Fiuevhaj-v55jhfxiAITq$$O1iYZ_vrFKNbnVKXevUjJ",
+    "target" : "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ",
+    "targetPort" : "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX"
+  }, {
+    "id" : "rk6Ll4dOyeyvrWo5d78Ak",
+    "source" : "KCVlx-XnrW0zIik0uS6mZ$$F9XN4ysmY01Om7wH-h1Fe",
+    "sourcePort" : "g5AnuhUuPUaBmxFKj86_U$$AXD2wsJqHxjPzUcp9GAZC",
+    "target" : "XNa1_nly3Ov3np2V6KKL3$$j0tLXj83kJV1hNiNVgixK",
+    "targetPort" : "pDcUsP3DqDzqADXDD-hb6$$BpV16Hx-7r8RavuvLGGhA"
+  }, {
+    "id" : "BcGiqRcu4EbRFZcVZsvNE",
+    "source" : "XNa1_nly3Ov3np2V6KKL3$$j0tLXj83kJV1hNiNVgixK",
+    "sourcePort" : "fw4yq7_wZSSQZaTkZO8qL$$PTnJWP67uG1AEmbWmuTqF",
+    "target" : "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ",
+    "targetPort" : "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd"
+  }, {
+    "id" : "DusIRlDNxgdERG3Vhv_z_",
+    "source" : "B7Zl_PqMjsN4Apq7wfPq4$$j49-h0qKHnQOLhu7LvXoM",
+    "sourcePort" : "LxQMufa8ihl69wEHO0Aik$$v5I3xL04a7FufMO3p9S2O",
+    "target" : "p2JJ5_i4XosqUshFHwE8d$$vWs_iow53Af8dpKzU0Dt3",
+    "targetPort" : "A7nCB1OZPxMDGfod3W9l-$$V-11gMivo2B3QCuEws9aV"
+  }, {
+    "id" : "qgsxzKtzNJR505Gbt1WkA",
+    "source" : "p2JJ5_i4XosqUshFHwE8d$$vWs_iow53Af8dpKzU0Dt3",
+    "sourcePort" : "pxzf7OiF6dcT564VRUCF9$$RbuPqoGn37IPSrbkUg8qf",
+    "target" : "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ",
+    "targetPort" : "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5"
+  }, {
+    "id" : "B7O50d3Ap_EqNSrOG3ZS_",
+    "source" : "xxowmOAuTmPhSyTgJnHw2$$_FuzfRGWltTMztxJL-bsr",
+    "sourcePort" : "Fi6DIEvwGM3Wpz-E_nWk7$$MElipU47euZuPtVp7PFtH",
+    "target" : "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ",
+    "targetPort" : "q8Lj-o3Eth0Lyvc0tfL-Y$$u9hDD3qNKronrx2OUPszN"
+  }, {
+    "id" : "3uVbu3t2S2VFZ9klcd5Q3",
+    "source" : "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ",
+    "sourcePort" : "GeVErb_oqdIobl0ruT2QV$$FQnwYfB6KGGJzjpheCa-F",
+    "target" : "yHVLzPK3tVVFtW5PbEsaM$$b1JdvLmoAOHjLja0uHhrJ",
+    "targetPort" : "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw"
+  }, {
+    "id" : "XW151rf34TjlFlbIsIsLl",
+    "source" : "yHVLzPK3tVVFtW5PbEsaM$$b1JdvLmoAOHjLja0uHhrJ",
+    "sourcePort" : "ESTHFcPB4o2_K8MdJrY7P$$4BKJNHcpzHoOu8J8AWcY3",
+    "target" : "NhDNssh5HNHu0TSxBPn67$$XDDnLxqCfZmoaOa8SWZWm",
+    "targetPort" : "JqwvRrI3yPxPzJP-ZiHWA$$KUfLHWIKOFtw3T037McOa"
+  }, {
+    "id" : "SqRkWukbv7ODQOWz4k5-7",
+    "source" : "B7Zl_PqMjsN4Apq7wfPq4$$j49-h0qKHnQOLhu7LvXoM",
+    "sourcePort" : "LxQMufa8ihl69wEHO0Aik$$v5I3xL04a7FufMO3p9S2O",
+    "target" : "fVA8CdXZxcMhPvQ221mby$$E6cTFY_awXXqo5dkKCgjh",
+    "targetPort" : "bARsbPaI9m5PKaPA93-7M$$3zS_tLQaBEdkdWnfadENx"
+  }, {
+    "id" : "HDnIUhJCsS_ord2E_iXEc",
+    "source" : "B7Zl_PqMjsN4Apq7wfPq4$$j49-h0qKHnQOLhu7LvXoM",
+    "sourcePort" : "LxQMufa8ihl69wEHO0Aik$$v5I3xL04a7FufMO3p9S2O",
+    "target" : "xxowmOAuTmPhSyTgJnHw2$$_FuzfRGWltTMztxJL-bsr",
+    "targetPort" : "bvbaLN8VvPeUgZ1YAIzHl$$P3q9L_OVTPL12VCiLV3I9"
+  } ],
+  "processes" : {
+    "NhDNssh5HNHu0TSxBPn67$$XDDnLxqCfZmoaOa8SWZWm" : {
+      "id" : "NhDNssh5HNHu0TSxBPn67$$XDDnLxqCfZmoaOa8SWZWm",
+      "component" : "Target",
+      "metadata" : {
+        "label" : "fin_data_out",
+        "slug" : "fin_data_out",
+        "x" : 120,
+        "y" : -60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "JqwvRrI3yPxPzJP-ZiHWA$$KUfLHWIKOFtw3T037McOa",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "transaction_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "transaction_ts",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "posting_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "txn_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "amount",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_category",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "channel",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "balance",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "branch_code",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_activity_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/fin_data_out"
+      }
+    },
+    "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ" : {
+      "id" : "Vv7dnuazvn-DO2dBiy9oK$$h_2fE4jVzukDeT35QFawJ",
+      "component" : "Join",
+      "metadata" : {
+        "label" : "join_multiple_dataframes",
+        "slug" : "join_multiple_dataframes",
+        "x" : -460,
+        "y" : -60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Combines transaction, account, and customer information to provide a comprehensive view of each transaction along with customer and account details, supporting enhanced customer insights and risk evaluation.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "transaction_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier for each transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier for the account involved in the transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "transaction_ts",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Exact date and time when the transaction occurred.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "posting_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Date when the transaction was officially recorded.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "txn_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Type of transaction, such as debit or credit.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "amount",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total value of the transaction in the specified currency.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Type of currency used for the transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the business or merchant where the transaction occurred.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_category",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Category describing the type of merchant or business for the transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "channel",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Method or platform through which the transaction was made.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current state of the transaction, such as successful, pending, or failed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd",
+          "slug" : "in1",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier assigned to each account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier for the customer who owns the account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Type of account held, such as savings or checking.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Currency in which the account balance is maintained.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Date when the account was opened.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current state of the account, such as active or closed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "balance",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total funds available in the account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "branch_code",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Code identifying the branch where the account is held.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_activity_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Timestamp of the most recent transaction or activity on the account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5",
+          "slug" : "in2",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier assigned to each customer.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's given name.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's family or surname.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's date of birth, used for age verification and eligibility.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's email address for communication and notifications.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's contact phone number.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Country where the customer resides.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current status of the customer's identity verification process.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Assessment of the customer's risk profile for business or compliance purposes.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Timestamp when the customer account was created.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The most recent date and time when the customer's information was changed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "q8Lj-o3Eth0Lyvc0tfL-Y$$u9hDD3qNKronrx2OUPszN",
+          "slug" : "in3",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "GeVErb_oqdIobl0ruT2QV$$FQnwYfB6KGGJzjpheCa-F",
+          "slug" : "out",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "transaction_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "transaction_ts",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "posting_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "txn_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "amount",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_category",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "channel",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "balance",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "branch_code",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_activity_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : true,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "conditions" : [ {
+          "alias" : "in1",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.account_id = in1.account_id"
+          },
+          "joinType" : "inner"
+        }, {
+          "alias" : "in2",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.customer_id = in2.customer_id"
+          },
+          "joinType" : "inner"
+        }, {
+          "alias" : "in3",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.customer_id = in3.customer_id"
+          },
+          "joinType" : "inner"
+        } ],
+        "expressions" : [ {
+          "target" : "transaction_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.transaction_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "account_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.account_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "transaction_ts",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.transaction_ts"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "posting_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.posting_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "txn_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.txn_type"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "amount",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.amount"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "currency",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.currency"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "merchant_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.merchant_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "merchant_category",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.merchant_category"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "channel",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in0.channel"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "customer_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.customer_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "account_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.account_type"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "open_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.open_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "status",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.status"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "balance",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.balance"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "branch_code",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.branch_code"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "last_activity_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in1.last_activity_at"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "first_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.first_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "last_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.last_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "date_of_birth",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.date_of_birth"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "email",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.email"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "phone",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.phone"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "country",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.country"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "kyc_status",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.kyc_status"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "risk_rating",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.risk_rating"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "created_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.created_at"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "updated_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "in2.updated_at"
+          },
+          "description" : "",
+          "_row_id" : null
+        } ],
+        "hints" : [ {
+          "id" : "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX",
+          "alias" : "in0",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd",
+          "alias" : "in1",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5",
+          "alias" : "in2",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "q8Lj-o3Eth0Lyvc0tfL-Y$$u9hDD3qNKronrx2OUPszN",
+          "alias" : "in3",
+          "hintType" : "none",
+          "propagateColumns" : false
+        } ],
+        "allIn1" : null,
+        "activeTab" : "expressions",
+        "columnsSelector" : [ "q8Lj-o3Eth0Lyvc0tfL-Y$$u9hDD3qNKronrx2OUPszN##customer_id", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##account_id", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##customer_id", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##customer_id", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##account_id", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##merchant_name", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##open_date", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##date_of_birth", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##posting_date", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##kyc_status", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##currency", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##email", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##transaction_ts", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##first_name", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##created_at", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##transaction_id", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##balance", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##phone", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##channel", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##merchant_category", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##country", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##last_name", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##txn_type", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##last_activity_at", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##customer_id", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##account_id", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##updated_at", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##branch_code", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##account_type", "HkkXXbBFzqUWA0ny1CaJR$$T3vPaos4AGQVQfN6TZWc5##risk_rating", "PNFL9Y0lPFY-nIb8VzF8t$$khKD42LIjtM-Mnu3GNmVd##status", "xv3QLhrWtx8mMzRd5jdIl$$T1zigm9CZAvkcom2C6zWX##amount" ],
+        "allIn0" : null,
+        "whereClause" : null,
+        "headAlias" : "in0"
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Join",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "B7Zl_PqMjsN4Apq7wfPq4$$j49-h0qKHnQOLhu7LvXoM" : {
+      "id" : "B7Zl_PqMjsN4Apq7wfPq4$$j49-h0qKHnQOLhu7LvXoM",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "demos_customers",
+        "slug" : "demos_customers",
+        "x" : -1180,
+        "y" : 60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "LxQMufa8ihl69wEHO0Aik$$v5I3xL04a7FufMO3p9S2O",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/demos_customers"
+      }
+    },
+    "yHVLzPK3tVVFtW5PbEsaM$$b1JdvLmoAOHjLja0uHhrJ" : {
+      "id" : "yHVLzPK3tVVFtW5PbEsaM$$b1JdvLmoAOHjLja0uHhrJ",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "add_txn_type_column",
+        "slug" : "add_txn_type_column",
+        "x" : -160,
+        "y" : -60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Standardizes transaction type information for each transaction, supporting consistent reporting and analysis.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "transaction_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "transaction_ts",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "posting_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "txn_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "amount",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_category",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "channel",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "balance",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "branch_code",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_activity_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "ESTHFcPB4o2_K8MdJrY7P$$4BKJNHcpzHoOu8J8AWcY3",
+          "slug" : "out",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "transaction_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "transaction_ts",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "posting_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "txn_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "amount",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_category",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "channel",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "balance",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "branch_code",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_activity_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : true,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "importLanguage" : "${$.workflow.metainfo.frontEndLanguage}",
+        "expressions" : [ {
+          "target" : "transaction_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "transaction_id"
+          },
+          "description" : ""
+        }, {
+          "target" : "account_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "account_id"
+          },
+          "description" : ""
+        }, {
+          "target" : "transaction_ts",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "transaction_ts"
+          },
+          "description" : ""
+        }, {
+          "target" : "posting_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "posting_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "txn_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "lower(txn_type)"
+          },
+          "description" : ""
+        }, {
+          "target" : "amount",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "amount"
+          },
+          "description" : ""
+        }, {
+          "target" : "merchant_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "merchant_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "merchant_category",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "merchant_category"
+          },
+          "description" : ""
+        }, {
+          "target" : "channel",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "channel"
+          },
+          "description" : ""
+        }, {
+          "target" : "account_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "account_type"
+          },
+          "description" : ""
+        }, {
+          "target" : "currency",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "currency"
+          },
+          "description" : ""
+        }, {
+          "target" : "open_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "open_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "status",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "status"
+          },
+          "description" : ""
+        }, {
+          "target" : "balance",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "balance"
+          },
+          "description" : ""
+        }, {
+          "target" : "branch_code",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "branch_code"
+          },
+          "description" : ""
+        }, {
+          "target" : "last_activity_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "last_activity_at"
+          },
+          "description" : ""
+        }, {
+          "target" : "customer_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "customer_id"
+          },
+          "description" : ""
+        }, {
+          "target" : "first_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "first_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "last_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "last_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "date_of_birth",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "date_of_birth"
+          },
+          "description" : ""
+        }, {
+          "target" : "email",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "email"
+          },
+          "description" : ""
+        }, {
+          "target" : "phone",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "phone"
+          },
+          "description" : ""
+        }, {
+          "target" : "country",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "country"
+          },
+          "description" : ""
+        }, {
+          "target" : "kyc_status",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "kyc_status"
+          },
+          "description" : ""
+        }, {
+          "target" : "risk_rating",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "risk_rating"
+          },
+          "description" : ""
+        }, {
+          "target" : "created_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "created_at"
+          },
+          "description" : ""
+        }, {
+          "target" : "updated_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "updated_at"
+          },
+          "description" : ""
+        } ],
+        "importString" : "",
+        "activeTab" : "expressions",
+        "columnsSelector" : [ "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##kyc_status", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##currency", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##amount", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##country", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##last_name", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##last_activity_at", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##merchant_category", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##first_name", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##merchant_name", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##created_at", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##risk_rating", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##account_type", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##email", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##updated_at", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##customer_id", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##balance", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##phone", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##transaction_ts", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##txn_type", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##posting_date", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##date_of_birth", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##branch_code", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##account_id", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##channel", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##status", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##transaction_id", "OgpXWHn7noFSGgydbkq6k$$SS053_yxs_3eZKXwsBpuw##open_date" ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Reformat",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "p2JJ5_i4XosqUshFHwE8d$$vWs_iow53Af8dpKzU0Dt3" : {
+      "id" : "p2JJ5_i4XosqUshFHwE8d$$vWs_iow53Af8dpKzU0Dt3",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "verified_kyc_only",
+        "slug" : "verified_kyc_only",
+        "x" : -820,
+        "y" : 60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Filters and returns only customers who have completed identity verification.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "A7nCB1OZPxMDGfod3W9l-$$V-11gMivo2B3QCuEws9aV",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier assigned to each customer.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's given name.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's family or surname.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's date of birth, used for age verification and eligibility.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's email address for communication and notifications.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's contact phone number.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Country where the customer resides.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current status of the customer's identity verification process.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Assessment of the customer's risk profile for business or compliance purposes.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Timestamp when the customer account was created.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The most recent date and time when the customer's information was changed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "pxzf7OiF6dcT564VRUCF9$$RbuPqoGn37IPSrbkUg8qf",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ "A7nCB1OZPxMDGfod3W9l-$$V-11gMivo2B3QCuEws9aV##kyc_status" ],
+        "condition" : {
+          "format" : "sql",
+          "expression" : "kyc_status = \"VERIFIED\""
+        }
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Filter",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "fVA8CdXZxcMhPvQ221mby$$E6cTFY_awXXqo5dkKCgjh" : {
+      "id" : "fVA8CdXZxcMhPvQ221mby$$E6cTFY_awXXqo5dkKCgjh",
+      "component" : "SQLStatement",
+      "metadata" : {
+        "label" : "universal_qc_report",
+        "slug" : "universal_qc_report",
+        "x" : -820,
+        "y" : 380,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Generates a comprehensive quality control report for business data, providing insights into data completeness, structure, and potential issues to support reliable decision-making.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "bARsbPaI9m5PKaPA93-7M$$3zS_tLQaBEdkdWnfadENx",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier assigned to each customer.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's given name.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's family or surname.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's date of birth, used for age verification and eligibility.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's email address for communication and notifications.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's contact phone number.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Country where the customer resides.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current status of the customer's identity verification process.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Assessment of the customer's risk profile for business or compliance purposes.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Timestamp when the customer account was created.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The most recent date and time when the customer's information was changed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "6-J7FxVuPqMCSv4FdAmWc$$587deJhoFN1HnJGiVVwLs",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "fileTabs" : [ {
+          "path" : "out",
+          "id" : "6-J7FxVuPqMCSv4FdAmWc$$587deJhoFN1HnJGiVVwLs",
+          "language" : "sql",
+          "content" : "-- ============================================================\r\n-- SQL Statement Gem: Universal QC Report\r\n-- Inputs are temp views created from wired inputs (in0, in1, ...)\r\n-- ============================================================\r\n\r\nWITH\r\n-- ------------------------------------------------------------\r\n-- 1) INPUT REGISTRY (THIS IS THE ONLY PLACE YOU MAINTAIN INPUTS)\r\n--    Add/remove one UNION ALL branch per wired input view.\r\n-- ------------------------------------------------------------\r\nstats AS (\r\n  SELECT\r\n    'in0' AS table_name,\r\n    COUNT(*) AS row_count,\r\n    COALESCE(MAX(typeof(struct(*))), '<empty_or_schema_unavailable>') AS schema_type\r\n  FROM in0\r\n\r\n  -- Add more like this:\r\n  -- UNION ALL\r\n  -- SELECT 'in3' AS table_name, COUNT(*) AS row_count,\r\n  --        COALESCE(MAX(typeof(struct(*))), '<empty_or_schema_unavailable>') AS schema_type\r\n  -- FROM in3\r\n),\r\n\r\n-- ------------------------------------------------------------\r\n-- 2) GENERIC / GLOBAL CHECKS (schema-agnostic)\r\n-- ------------------------------------------------------------\r\nauto_tests AS (\r\n  -- Row count (INFO)\r\n  SELECT\r\n    s.table_name,\r\n    'row_count' AS check_name,\r\n    'INFO' AS status,\r\n    CAST(s.row_count AS STRING) AS observed,\r\n    CAST(NULL AS STRING) AS expected,\r\n    'Row count of the wired input view' AS message,\r\n    s.row_count,\r\n    s.schema_type\r\n  FROM stats s\r\n\r\n  UNION ALL\r\n\r\n  -- Not empty (PASS/FAIL)\r\n  SELECT\r\n    s.table_name,\r\n    'not_empty' AS check_name,\r\n    CASE WHEN s.row_count > 0 THEN 'PASS' ELSE 'FAIL' END AS status,\r\n    CAST(s.row_count AS STRING) AS observed,\r\n    '> 0' AS expected,\r\n    'Input must contain at least 1 row' AS message,\r\n    s.row_count,\r\n    s.schema_type\r\n  FROM stats s\r\n\r\n  UNION ALL\r\n\r\n  -- Schema signature (INFO)\r\n  SELECT\r\n    s.table_name,\r\n    'schema_type' AS check_name,\r\n    'INFO' AS status,\r\n    s.schema_type AS observed,\r\n    CAST(NULL AS STRING) AS expected,\r\n    'DDL-formatted schema derived via typeof(struct(*))' AS message,\r\n    s.row_count,\r\n    s.schema_type\r\n  FROM stats s\r\n),\r\n\r\n-- ------------------------------------------------------------\r\n-- 3) MANUAL / TABLE-SPECIFIC CHECKS\r\n--    Keep the SAME output columns as auto_tests so UNION ALL works.\r\n--    Default is empty; uncomment/add checks as you need.\r\n-- ------------------------------------------------------------\r\nmanual_tests AS (\r\n  -- Default: no manual tests\r\n  SELECT\r\n    CAST(NULL AS STRING)  AS table_name,\r\n    CAST(NULL AS STRING)  AS check_name,\r\n    CAST(NULL AS STRING)  AS status,\r\n    CAST(NULL AS STRING)  AS observed,\r\n    CAST(NULL AS STRING)  AS expected,\r\n    CAST(NULL AS STRING)  AS message,\r\n    CAST(NULL AS BIGINT)  AS row_count,\r\n    CAST(NULL AS STRING)  AS schema_type\r\n  WHERE 1 = 0\r\n\r\n  -- Example manual test (uncomment & adjust):\r\n  -- Checks that transaction_id starts with 'T' for in0\r\n  --\r\n  -- UNION ALL\r\n  -- SELECT\r\n  --   'in0' AS table_name,\r\n  --   'transaction_id_prefix_T' AS check_name,\r\n  --   CASE WHEN x.bad_cnt = 0 THEN 'PASS' ELSE 'FAIL' END AS status,\r\n  --   CAST(x.bad_cnt AS STRING) AS observed,\r\n  --   '0' AS expected,\r\n  --   'Rows where transaction_id is NULL or does not start with T' AS message,\r\n  --   s.row_count,\r\n  --   s.schema_type\r\n  -- FROM (\r\n  --   SELECT SUM(\r\n  --            CASE WHEN transaction_id IS NULL OR substring(transaction_id, 1, 1) <> 'T'\r\n  --                 THEN 1 ELSE 0 END\r\n  --          ) AS bad_cnt\r\n  --   FROM in0\r\n  -- ) x\r\n  -- JOIN stats s ON s.table_name = 'in0'\r\n),\r\n\r\n-- ------------------------------------------------------------\r\n-- 4) COMBINE + ADD A SUMMARY ROW\r\n-- ------------------------------------------------------------\r\nall_tests AS (\r\n  SELECT * FROM auto_tests\r\n  UNION ALL\r\n  SELECT * FROM manual_tests\r\n),\r\nsummary AS (\r\n  SELECT\r\n    '__SUMMARY__' AS table_name,\r\n    'fail_count'  AS check_name,\r\n    CASE WHEN SUM(CASE WHEN status = 'FAIL' THEN 1 ELSE 0 END) = 0\r\n         THEN 'PASS' ELSE 'FAIL' END AS status,\r\n    CAST(SUM(CASE WHEN status = 'FAIL' THEN 1 ELSE 0 END) AS STRING) AS observed,\r\n    '0' AS expected,\r\n    'Number of FAIL checks across all inputs' AS message,\r\n    CAST(NULL AS BIGINT) AS row_count,\r\n    CAST(NULL AS STRING) AS schema_type\r\n  FROM all_tests\r\n)\r\n\r\nSELECT * FROM all_tests\r\nUNION ALL\r\nSELECT * FROM summary\r\nORDER BY\r\n  CASE status\r\n    WHEN 'FAIL' THEN 0\r\n    WHEN 'WARN' THEN 1\r\n    WHEN 'PASS' THEN 2\r\n    ELSE 3\r\n  END,\r\n  table_name,\r\n  check_name;\r\n"
+        } ],
+        "inputPortNames" : [ "in0" ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/SQLStatement",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "MytNc9aNrI6S9QsQbCvl9$$pkC-gMoGsj2-FfVM1EzPW" : {
+      "id" : "MytNc9aNrI6S9QsQbCvl9$$pkC-gMoGsj2-FfVM1EzPW",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "demos_transactions",
+        "slug" : "demos_transactions",
+        "x" : -1180,
+        "y" : -300,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "84jUtcgIqpPRqn4wO7ThK$$FIHaVE-zS5hgEDxZIA4Km",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/demos_transactions"
+      }
+    },
+    "xxowmOAuTmPhSyTgJnHw2$$_FuzfRGWltTMztxJL-bsr" : {
+      "id" : "xxowmOAuTmPhSyTgJnHw2$$_FuzfRGWltTMztxJL-bsr",
+      "component" : "Script",
+      "metadata" : {
+        "label" : "noop_with_catalog_query",
+        "slug" : "noop_with_catalog_query",
+        "x" : -820,
+        "y" : 220,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Passes data through unchanged while providing a quality check report to ensure the data is present, has columns, and contains no duplicate column names.",
+        "autoUpdateComment" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "bvbaLN8VvPeUgZ1YAIzHl$$P3q9L_OVTPL12VCiLV3I9",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier assigned to each customer.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's given name.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's family or surname.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's date of birth, used for age verification and eligibility.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's email address for communication and notifications.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Customer's contact phone number.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Country where the customer resides.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current status of the customer's identity verification process.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Assessment of the customer's risk profile for business or compliance purposes.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Timestamp when the customer account was created.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The most recent date and time when the customer's information was changed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "Fi6DIEvwGM3Wpz-E_nWk7$$MElipU47euZuPtVp7PFtH",
+          "slug" : "out0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "first_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date_of_birth",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "email",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "phone",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "kyc_status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "risk_rating",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "created_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "updated_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "KJOhCXfNZcJ-lHeGj6wd2$$NFovprrsO3qdWq28DmnzT",
+          "slug" : "out1",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "qc_all_result",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "qc_in0_message",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "qc_in0_result",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "qc_out0_message",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "qc_out0_result",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : true,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "script" : "from collections import Counter\r\nfrom pyspark.sql import DataFrame\r\n\r\n# -----------------------------\r\n# out0: straight pass-through\r\n# -----------------------------\r\ntry:\r\n    out0 = in0  # type: ignore[name-defined]\r\nexcept NameError as e:\r\n    raise NameError(\"Expected an input DataFrame named 'in0' to be wired into this Script gem.\") from e\r\n\r\n\r\n# ------------------------------------------------------------------\r\n# Universal quality check (works on ANY DataFrame)\r\n# Returns results instead of raising, so we can emit a QC output.\r\n# ------------------------------------------------------------------\r\ndef qc_universal(df: DataFrame, name: str = \"df\", require_non_empty: bool = True) -> dict:\r\n    failures = []\r\n\r\n    if df is None:\r\n        return {\"name\": name, \"result\": \"FAIL\", \"message\": \"DataFrame is None\"}\r\n\r\n    # schema / columns\r\n    cols = df.columns\r\n    if not cols:\r\n        failures.append(\"0 columns (empty schema)\")\r\n\r\n    # duplicate column names (common after joins/selects)\r\n    dupes = [c for c, n in Counter(cols).items() if n > 1]\r\n    if dupes:\r\n        failures.append(f\"duplicate column names: {dupes}\")\r\n\r\n    # non-empty check (cheap: only checks existence of at least 1 row)\r\n    if require_non_empty:\r\n        try:\r\n            is_empty = len(df.take(1)) == 0\r\n        except Exception as e:\r\n            is_empty = True\r\n            failures.append(f\"could not evaluate emptiness: {e}\")\r\n\r\n        if is_empty:\r\n            failures.append(\"0 rows\")\r\n\r\n    if failures:\r\n        return {\"name\": name, \"result\": \"FAIL\", \"message\": \"; \".join(failures)}\r\n\r\n    return {\"name\": name, \"result\": \"PASS\", \"message\": \"OK\"}\r\n\r\n\r\n# -----------------------------\r\n# out1: QC-only output\r\n# -----------------------------\r\nqc_in0 = qc_universal(in0, \"in0\", require_non_empty=True)   # type: ignore[name-defined]\r\nqc_out0 = qc_universal(out0, \"out0\", require_non_empty=True)\r\n\r\nqc_all_result = \"PASS\" if (qc_out0[\"result\"] == \"PASS\" and qc_in0[\"result\"] == \"PASS\") else \"FAIL\"\r\n\r\nout1 = spark.createDataFrame([{\r\n    \"qc_in0_result\": qc_in0[\"result\"],\r\n    \"qc_in0_message\": qc_in0[\"message\"],\r\n    \"qc_out0_result\": qc_out0[\"result\"],\r\n    \"qc_out0_message\": qc_out0[\"message\"],\r\n    \"qc_all_result\": qc_all_result,\r\n}])\r\n\r\n# NOTE: Ensure the Script gem is configured with TWO outputs: out0 and out1\r\nreturn out0, out1\r\n\r\n",
+        "scriptMethodHeader" : "def Script(spark: SparkSession, in0: DataFrame) -> (DataFrame, DataFrame):",
+        "scriptMethodFooter" : "    return (out0, out1)"
+      }
+    },
+    "WZ3ozSnj5BKzw9qOEmxYv$$PNVWzbUKmAlnX0EphUI0t" : {
+      "id" : "WZ3ozSnj5BKzw9qOEmxYv$$PNVWzbUKmAlnX0EphUI0t",
+      "component" : "SQLStatement",
+      "metadata" : {
+        "label" : "load_iter27_left_table",
+        "slug" : "load_iter27_left_table",
+        "x" : -820,
+        "y" : 540,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Retrieves all records from a business data table for further analysis or reporting.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "Wu-PE3IiehSN0KQ90TwjW$$p_UCFYb2H3aCmK66IX65J",
+          "slug" : "out",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "id",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "state",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : true,
+        "autoUpdateOnRun" : true
+      },
+      "properties" : {
+        "fileTabs" : [ {
+          "path" : "out",
+          "id" : "Wu-PE3IiehSN0KQ90TwjW$$p_UCFYb2H3aCmK66IX65J",
+          "language" : "sql",
+          "content" : "select * from chris_demos.demos.iter27_left;"
+        } ],
+        "inputPortNames" : [ ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/SQLStatement",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "-2GaJBdN1jkHpOxtlZ3zu$$UO1tKOya6XML9dqk6Fxpc" : {
+      "id" : "-2GaJBdN1jkHpOxtlZ3zu$$UO1tKOya6XML9dqk6Fxpc",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "card_payment_filter",
+        "slug" : "card_payment_filter",
+        "x" : -820,
+        "y" : -300,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Filters transactions to include only card payments and related fees.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "bJC6AD6IkBtFaYx46L4dK$$8weEFPlP0yuqBTOEtFAN-",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "transaction_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier for each transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier for the account involved in the transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "transaction_ts",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Exact date and time when the transaction occurred.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "posting_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Date when the transaction was officially recorded.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "txn_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Type of transaction, such as debit or credit.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "amount",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total value of the transaction in the specified currency.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Type of currency used for the transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the business or merchant where the transaction occurred.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "merchant_category",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Category describing the type of merchant or business for the transaction.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "channel",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Method or platform through which the transaction was made.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current state of the transaction, such as successful, pending, or failed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "Fiuevhaj-v55jhfxiAITq$$O1iYZ_vrFKNbnVKXevUjJ",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ "bJC6AD6IkBtFaYx46L4dK$$8weEFPlP0yuqBTOEtFAN-##txn_type" ],
+        "condition" : {
+          "format" : "sql",
+          "expression" : "txn_type = \"CARD_PAYMENT\" or txn_type = \"FEE\""
+        }
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Filter",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "XNa1_nly3Ov3np2V6KKL3$$j0tLXj83kJV1hNiNVgixK" : {
+      "id" : "XNa1_nly3Ov3np2V6KKL3$$j0tLXj83kJV1hNiNVgixK",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "open_status_filter",
+        "slug" : "open_status_filter",
+        "x" : -820,
+        "y" : -120,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Identifies records that are currently open for action or review.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "pDcUsP3DqDzqADXDD-hb6$$BpV16Hx-7r8RavuvLGGhA",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "account_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier assigned to each account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "customer_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Unique identifier for the customer who owns the account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "account_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Type of account held, such as savings or checking.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Currency in which the account balance is maintained.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Date when the account was opened.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "status",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Current state of the account, such as active or closed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "balance",
+              "type" : "decimal(18,2)",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total funds available in the account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "branch_code",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Code identifying the branch where the account is held.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "last_activity_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Timestamp of the most recent transaction or activity on the account.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "fw4yq7_wZSSQZaTkZO8qL$$PTnJWP67uG1AEmbWmuTqF",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ "pDcUsP3DqDzqADXDD-hb6$$BpV16Hx-7r8RavuvLGGhA##status" ],
+        "condition" : {
+          "format" : "sql",
+          "expression" : "status = \"OPEN\""
+        }
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Filter",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "KCVlx-XnrW0zIik0uS6mZ$$F9XN4ysmY01Om7wH-h1Fe" : {
+      "id" : "KCVlx-XnrW0zIik0uS6mZ$$F9XN4ysmY01Om7wH-h1Fe",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "demos_accounts",
+        "slug" : "demos_accounts",
+        "x" : -1180,
+        "y" : -120,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "g5AnuhUuPUaBmxFKj86_U$$AXD2wsJqHxjPzUcp9GAZC",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/demos_accounts"
+      }
+    },
+    "Vk_0Be1OkW3i_i0NSGyOw$$TwV7A3SGrJCGP1mnWHOnl" : {
+      "id" : "Vk_0Be1OkW3i_i0NSGyOw$$TwV7A3SGrJCGP1mnWHOnl",
+      "component" : "Directory",
+      "metadata" : {
+        "label" : "Directory_1",
+        "slug" : "Directory_1",
+        "x" : -520,
+        "y" : 300,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "JYkiTOfIasdqxWl7jCdHd$$p2g1aD5L_6x9d3WtDSu3b",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "path" : "",
+        "includeSubDirs" : false,
+        "filePattern" : "*.*"
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Directory",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ ],
+    "outputs" : [ ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  },
+  "diagnostics" : [ {
+    "property" : "$.workflow.processes.Vk_0Be1OkW3i_i0NSGyOw$$TwV7A3SGrJCGP1mnWHOnl.properties.path",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 1,
+    "message" : "Directory path can not be empty",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  } ]
+}
